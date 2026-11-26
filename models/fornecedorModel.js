@@ -4,36 +4,36 @@ const fornecedores = [
         id: 1,
         fornecedor: "Joao e Filhos Cia Ltda",
         cnpj: "12456789000102",
-        grupo: "F1",
-        vcompras: 345000.00
+        grupo: "F2",
+        vcompras: 335000.00
     },
     {
         id: 2,
         fornecedor: "Maria Eduarda Bolinhos Ltda",
         cnpj: "13456789000103",
-        grupo: "F2",
-        vcompras: 255500.00
+        grupo: "F1",
+        vcompras: 155000.00
     },
     {
         id: 3,
         fornecedor: "Sophia Look Ltda",
         cnpj: "14567890000104",
         grupo: "F2",
-        vcompras: 567000.00
+        vcompras: 676700.00
     },
     {
         id: 4,
         fornecedor: "Maria Doces Ltda",
         cnpj: "15678901000105",
-        grupo: "F3",
-        vcompras: 189000.00
+        grupo: "F2",
+        vcompras: 186700.00
     },
     {
         id: 5,
         fornecedor: "Felipe Pastelaria Ltda",
         cnpj: "16789012000106",
-        grupo: "F1",
-        vcompras: 427000.00
+        grupo: "F3",
+        vcompras: 423000.00
     }
 ];
 
